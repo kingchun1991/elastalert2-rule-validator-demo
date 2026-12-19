@@ -31,7 +31,9 @@ jobs:
           rules-dir: rules
           validate-dir: validate
           custom-modules-dir: custom-modules            # only needed for rules with custom alerters
-          # Optional report e-mail (GitHub-hosted runners block port 25):
+          # Optional report e-mail, off by default (needs an SMTP relay;
+          # GitHub-hosted runners block port 25):
+          # email: "true"
           # email-to: rules-team@example.com
           # email-from: ElastAlert CI <ci@example.com>
           # smtp-host: smtp.example.com
