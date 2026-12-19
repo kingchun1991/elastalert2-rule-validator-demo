@@ -1,0 +1,4 @@
+{
+  "_comment": "service.name is refunds: the filter excludes it -> 0 alerts",
+  "alerts": 0
+}

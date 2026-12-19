@@ -1,0 +1,4 @@
+{
+  "_comment": "4xx only: the filter (status >= 500) excludes every document -> 0 alerts",
+  "alerts": 0
+}

@@ -1,0 +1,4 @@
+{
+  "_comment": "6 failures for alice in 5 minutes -> 1 alert",
+  "alerts": 1
+}

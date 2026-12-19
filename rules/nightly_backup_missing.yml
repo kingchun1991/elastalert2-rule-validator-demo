@@ -1,0 +1,15 @@
+# Fewer than 1 "backup finished" event in 24 hours. Static checks only (no sample).
+name: nightly_backup_missing
+type: flatline
+index: "logs-jobs-*"
+timestamp_field: "@timestamp"
+threshold: 1
+timeframe:
+  hours: 24
+use_count_query: true
+doc_type: "_doc"
+filter:
+  - term:
+      event.action: "backup_finished"
+alert:
+  - debug

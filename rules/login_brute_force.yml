@@ -1,0 +1,16 @@
+# 5 or more failed logins for the same user within 5 minutes.
+name: login_brute_force
+type: frequency
+index: "logs-auth-*"
+timestamp_field: "@timestamp"
+query_key: "user.name"
+num_events: 5
+timeframe:
+  minutes: 5
+filter:
+  - term:
+      event.action: "login_failed"
+alert:
+  - debug
+alert_text: "Possible brute force on account {0} from {1}"
+alert_text_args: ["user.name", "source.ip"]

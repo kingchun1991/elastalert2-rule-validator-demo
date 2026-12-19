@@ -1,0 +1,11 @@
+# A leading wildcard scans every term of the field on every run:
+# FILTER_EXPENSIVE_QUERY (high Elasticsearch/OpenSearch load).
+name: wildcard_search
+type: any
+index: "logs-web-*"
+timestamp_field: "@timestamp"
+filter:
+  - wildcard:
+      url.path: "*checkout*"
+alert:
+  - debug

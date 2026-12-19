@@ -1,0 +1,74 @@
+[
+  {
+    "@timestamp": "2026-11-30T08:00:00Z",
+    "event": {
+      "action": "login_failed"
+    },
+    "user": {
+      "name": "bob"
+    },
+    "source": {
+      "ip": "198.51.100.20"
+    }
+  },
+  {
+    "@timestamp": "2026-11-30T08:01:00Z",
+    "event": {
+      "action": "login_failed"
+    },
+    "user": {
+      "name": "carol"
+    },
+    "source": {
+      "ip": "198.51.100.20"
+    }
+  },
+  {
+    "@timestamp": "2026-11-30T08:02:00Z",
+    "event": {
+      "action": "login_failed"
+    },
+    "user": {
+      "name": "dave"
+    },
+    "source": {
+      "ip": "198.51.100.20"
+    }
+  },
+  {
+    "@timestamp": "2026-11-30T08:03:00Z",
+    "event": {
+      "action": "login_failed"
+    },
+    "user": {
+      "name": "erin"
+    },
+    "source": {
+      "ip": "198.51.100.20"
+    }
+  },
+  {
+    "@timestamp": "2026-11-30T08:04:00Z",
+    "event": {
+      "action": "login_failed"
+    },
+    "user": {
+      "name": "bob"
+    },
+    "source": {
+      "ip": "198.51.100.20"
+    }
+  },
+  {
+    "@timestamp": "2026-11-30T08:05:00Z",
+    "event": {
+      "action": "login_failed"
+    },
+    "user": {
+      "name": "carol"
+    },
+    "source": {
+      "ip": "198.51.100.20"
+    }
+  }
+]

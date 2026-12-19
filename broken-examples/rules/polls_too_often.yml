@@ -1,0 +1,12 @@
+# No filter, every index, polled every 5 seconds, with a 6-hour buffer:
+# RULE_INDEX_TOO_BROAD, RULE_NO_FILTER, RULE_RUN_TOO_OFTEN, RULE_QUERY_WINDOW_TOO_LARGE.
+name: polls_too_often
+type: any
+index: "*"
+timestamp_field: "@timestamp"
+run_every:
+  seconds: 5
+buffer_time:
+  hours: 6
+alert:
+  - debug

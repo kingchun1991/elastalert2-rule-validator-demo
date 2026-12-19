@@ -1,0 +1,9 @@
+[
+  {
+    "@timestamp": "2026-11-30T12:05:00Z",
+    "service": {
+      "name": "refunds"
+    },
+    "message": "refund payment declined"
+  }
+]

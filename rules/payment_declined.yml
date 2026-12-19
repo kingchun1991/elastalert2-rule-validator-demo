@@ -1,0 +1,14 @@
+# Every declined payment; repeated alerts are silenced for 1 minute (realert).
+name: payment_declined
+type: any
+index: "logs-payments-*"
+timestamp_field: "@timestamp"
+realert:
+  minutes: 1
+filter:
+  - term:
+      service.name: "payments"
+  - match_phrase:
+      message: "payment declined"
+alert:
+  - debug

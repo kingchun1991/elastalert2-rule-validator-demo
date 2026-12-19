@@ -1,0 +1,4 @@
+{
+  "_comment": "6 x 503 within a minute from one service -> 1 alert",
+  "alerts": 1
+}

@@ -1,0 +1,15 @@
+# 5 or more HTTP 5xx responses from one service within 2 minutes.
+name: api_error_burst
+type: frequency
+index: "logs-web-*"
+timestamp_field: "@timestamp"
+query_key: "service.name"
+num_events: 5
+timeframe:
+  minutes: 2
+filter:
+  - range:
+      http.response.status_code:
+        gte: 500
+alert:
+  - debug

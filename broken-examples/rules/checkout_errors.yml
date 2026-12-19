@@ -1,0 +1,15 @@
+# The filter field has a typo (status_cod instead of status_code), so the
+# outage sample never matches: EXPECT_MISMATCH (expected 1 alert, got 0).
+name: checkout_errors
+type: frequency
+index: "logs-web-*"
+timestamp_field: "@timestamp"
+num_events: 3
+timeframe:
+  minutes: 5
+filter:
+  - range:
+      http.response.status_cod:
+        gte: 500
+alert:
+  - debug

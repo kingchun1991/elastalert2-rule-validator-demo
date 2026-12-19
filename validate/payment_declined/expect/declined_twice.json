@@ -1,0 +1,5 @@
+{
+  "_comment": "2 matches; the 2nd is silenced by realert (1 minute) -> 1 alert",
+  "alerts": 1,
+  "matches": 2
+}

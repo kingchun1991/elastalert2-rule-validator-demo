@@ -1,0 +1,46 @@
+[
+  {
+    "@timestamp": "2026-11-30T09:00:00Z",
+    "http": {
+      "response": {
+        "status_code": 502
+      }
+    },
+    "url": {
+      "path": "/api/checkout"
+    }
+  },
+  {
+    "@timestamp": "2026-11-30T09:00:10Z",
+    "http": {
+      "response": {
+        "status_code": 502
+      }
+    },
+    "url": {
+      "path": "/api/checkout"
+    }
+  },
+  {
+    "@timestamp": "2026-11-30T09:00:20Z",
+    "http": {
+      "response": {
+        "status_code": 502
+      }
+    },
+    "url": {
+      "path": "/api/checkout"
+    }
+  },
+  {
+    "@timestamp": "2026-11-30T09:00:30Z",
+    "http": {
+      "response": {
+        "status_code": 502
+      }
+    },
+    "url": {
+      "path": "/api/checkout"
+    }
+  }
+]

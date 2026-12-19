@@ -1,0 +1,13 @@
+# Optional custom alerter: writes one log line per alert for a log collector.
+# The alerter lives in custom-modules/custom_filters/ (not needed by other rules).
+name: disk_space_low
+type: any
+index: "metrics-host-*"
+timestamp_field: "@timestamp"
+filter:
+  - range:
+      system.filesystem.used.pct:
+        gte: 0.9
+alert:
+  - custom_filters.file_log_alerter.FileLogAlerter:
+      file_log_severity: CRITICAL

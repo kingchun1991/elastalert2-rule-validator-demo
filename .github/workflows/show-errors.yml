@@ -1,0 +1,23 @@
+# What a failing validation looks like: runs the action on broken-examples/
+# (fail-on: never, so this workflow stays green). Open the run's summary.
+name: Show errors (broken examples)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  broken-examples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: kingchun1991/elastalert2-rule-validator-action@v1
+        with:
+          rules-dir: broken-examples/rules
+          validate-dir: broken-examples/validate
+          fail-on: never
+          artifact-name: broken-examples-report

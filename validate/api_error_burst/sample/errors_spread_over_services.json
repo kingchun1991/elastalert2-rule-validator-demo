@@ -1,0 +1,86 @@
+[
+  {
+    "@timestamp": "2026-11-30T11:00:00Z",
+    "service": {
+      "name": "cart"
+    },
+    "http": {
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "path": "/api/cart"
+    }
+  },
+  {
+    "@timestamp": "2026-11-30T11:00:05Z",
+    "service": {
+      "name": "search"
+    },
+    "http": {
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "path": "/api/cart"
+    }
+  },
+  {
+    "@timestamp": "2026-11-30T11:00:10Z",
+    "service": {
+      "name": "cart"
+    },
+    "http": {
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "path": "/api/cart"
+    }
+  },
+  {
+    "@timestamp": "2026-11-30T11:00:15Z",
+    "service": {
+      "name": "users"
+    },
+    "http": {
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "path": "/api/cart"
+    }
+  },
+  {
+    "@timestamp": "2026-11-30T11:00:20Z",
+    "service": {
+      "name": "search"
+    },
+    "http": {
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "path": "/api/cart"
+    }
+  },
+  {
+    "@timestamp": "2026-11-30T11:00:25Z",
+    "service": {
+      "name": "users"
+    },
+    "http": {
+      "response": {
+        "status_code": 500
+      }
+    },
+    "url": {
+      "path": "/api/cart"
+    }
+  }
+]

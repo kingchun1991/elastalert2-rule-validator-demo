@@ -1,0 +1,6 @@
+{
+  "alerts": 1,
+  "log": [
+    "[CRITICAL] TS=<DETECTED_TS> | RULE=disk_space_low | host=db-01 | message=<*>"
+  ]
+}

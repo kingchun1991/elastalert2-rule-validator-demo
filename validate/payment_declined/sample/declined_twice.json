@@ -1,0 +1,16 @@
+[
+  {
+    "@timestamp": "2026-11-30T12:00:00Z",
+    "service": {
+      "name": "payments"
+    },
+    "message": "card payment declined by issuer"
+  },
+  {
+    "@timestamp": "2026-11-30T12:00:30Z",
+    "service": {
+      "name": "payments"
+    },
+    "message": "wallet payment declined"
+  }
+]

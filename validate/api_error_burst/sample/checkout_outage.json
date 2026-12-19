@@ -1,0 +1,133 @@
+{
+  "took": 4,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 6,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": [
+      {
+        "_index": "logs-web-2026.11.30",
+        "_id": "doc-1",
+        "_score": null,
+        "_source": {
+          "@timestamp": "2026-11-30T09:00:00Z",
+          "service": {
+            "name": "checkout-api"
+          },
+          "http": {
+            "response": {
+              "status_code": 503
+            }
+          },
+          "url": {
+            "path": "/api/cart"
+          }
+        }
+      },
+      {
+        "_index": "logs-web-2026.11.30",
+        "_id": "doc-2",
+        "_score": null,
+        "_source": {
+          "@timestamp": "2026-11-30T09:00:10Z",
+          "service": {
+            "name": "checkout-api"
+          },
+          "http": {
+            "response": {
+              "status_code": 503
+            }
+          },
+          "url": {
+            "path": "/api/cart"
+          }
+        }
+      },
+      {
+        "_index": "logs-web-2026.11.30",
+        "_id": "doc-3",
+        "_score": null,
+        "_source": {
+          "@timestamp": "2026-11-30T09:00:20Z",
+          "service": {
+            "name": "checkout-api"
+          },
+          "http": {
+            "response": {
+              "status_code": 503
+            }
+          },
+          "url": {
+            "path": "/api/cart"
+          }
+        }
+      },
+      {
+        "_index": "logs-web-2026.11.30",
+        "_id": "doc-4",
+        "_score": null,
+        "_source": {
+          "@timestamp": "2026-11-30T09:00:30Z",
+          "service": {
+            "name": "checkout-api"
+          },
+          "http": {
+            "response": {
+              "status_code": 503
+            }
+          },
+          "url": {
+            "path": "/api/cart"
+          }
+        }
+      },
+      {
+        "_index": "logs-web-2026.11.30",
+        "_id": "doc-5",
+        "_score": null,
+        "_source": {
+          "@timestamp": "2026-11-30T09:00:40Z",
+          "service": {
+            "name": "checkout-api"
+          },
+          "http": {
+            "response": {
+              "status_code": 503
+            }
+          },
+          "url": {
+            "path": "/api/cart"
+          }
+        }
+      },
+      {
+        "_index": "logs-web-2026.11.30",
+        "_id": "doc-6",
+        "_score": null,
+        "_source": {
+          "@timestamp": "2026-11-30T09:00:50Z",
+          "service": {
+            "name": "checkout-api"
+          },
+          "http": {
+            "response": {
+              "status_code": 503
+            }
+          },
+          "url": {
+            "path": "/api/cart"
+          }
+        }
+      }
+    ]
+  }
+}

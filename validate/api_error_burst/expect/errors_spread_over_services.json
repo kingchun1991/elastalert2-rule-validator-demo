@@ -1,0 +1,4 @@
+{
+  "_comment": "6 x 500 but at most 2 per service (query_key) -> 0 alerts",
+  "alerts": 0
+}

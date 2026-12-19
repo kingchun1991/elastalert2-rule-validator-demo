@@ -1,0 +1,49 @@
+# Validate every rule on pushes, pull requests and release tags.
+# Offline: the checks run in the ElastAlert2 image with networking off, so no
+# Elasticsearch/OpenSearch is needed and no alert is sent.
+name: Validate ElastAlert2 rules
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    outputs:
+      status: ${{ steps.validate.outputs.status }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Validate rules
+        id: validate
+        uses: kingchun1991/elastalert2-rule-validator-action@v1
+        with:
+          elastalert-image: jertel/elastalert2:2.31.0   # the version you run in production
+          rules-dir: rules
+          validate-dir: validate
+          custom-modules-dir: custom-modules            # only needed for rules with custom alerters
+          # Optional report e-mail (GitHub-hosted runners block port 25):
+          # email-to: rules-team@example.com
+          # email-from: ElastAlert CI <ci@example.com>
+          # smtp-host: smtp.example.com
+          # smtp-username: ${{ secrets.SMTP_USERNAME }}
+          # smtp-password: ${{ secrets.SMTP_PASSWORD }}
+
+  # Deploy only when validation passed (no ERROR). Replace with your own step.
+  # deploy:
+  #   needs: validate
+  #   if: startsWith(github.ref, 'refs/tags/v')
+  #   runs-on: ubuntu-latest
+  #   environment: production
+  #   steps:
+  #     - uses: actions/checkout@v7
+  #     - run: ./deploy.sh rules/

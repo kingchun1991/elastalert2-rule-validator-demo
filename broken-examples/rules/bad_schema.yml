@@ -1,0 +1,5 @@
+# Missing the required "index" and no filter: SCHEMA_INVALID, RULE_NO_FILTER.
+name: bad_schema
+type: frequency
+alert:
+  - debug

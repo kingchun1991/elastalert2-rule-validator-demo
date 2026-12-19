@@ -1,0 +1,21 @@
+# The same check as a one-line job, using the reusable workflow.
+name: Validate (reusable workflow)
+
+on:
+  workflow_dispatch:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    uses: kingchun1991/elastalert2-rule-validator-action/.github/workflows/validate.yml@v1
+    with:
+      elastalert-image: jertel/elastalert2:2.31.0
+      custom-modules-dir: custom-modules
+      # Custom modules kept in another repository instead:
+      # custom-modules-repository: my-org/elastalert-modules
+      # custom-modules-path: "."
+    # secrets:
+    #   custom-modules-token: ${{ secrets.MODULES_READ_TOKEN }}
