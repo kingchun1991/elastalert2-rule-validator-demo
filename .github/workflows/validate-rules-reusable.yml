@@ -14,6 +14,7 @@ jobs:
     with:
       elastalert-image: jertel/elastalert2:2.31.0
       custom-modules-dir: custom-modules
+      artifact-name: reusable-workflow-report   # one name per validation in a workflow run
       # Custom modules kept in another repository instead:
       # custom-modules-repository: my-org/elastalert-modules
       # custom-modules-path: "."

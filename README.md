@@ -5,7 +5,8 @@
 This repository is an example of ElastAlert2 rules checked in GitHub Actions
 with [elastalert2-rule-validator-action](https://github.com/kingchun1991/elastalert2-rule-validator-action).
 The check is offline. It runs in the ElastAlert2 image with networking off, so
-no Elasticsearch or OpenSearch is needed and no alert is sent.
+no Elasticsearch or OpenSearch is needed and no alert is sent. It needs a Linux
+runner with Docker, such as `ubuntu-latest`.
 
 Copy this layout and [`.github/workflows/validate-rules.yml`](.github/workflows/validate-rules.yml)
 into your rules repository to get started.
